@@ -1,0 +1,29 @@
+# Virtual Environments (Never sync these across OSes)
+.venv/
+venv/
+env/
+ENV/
+
+# PyInstaller Build Outputs & Spec Files
+build/
+dist/
+*.spec
+*.manifest
+
+# Compiled Executables (Remove if you intentionally want to track binaries)
+*.exe
+*.app/
+*.dmg
+
+# Python Cache & Bytecode
+__pycache__/
+*.py[cod]
+*$py.class
+
+# OS-Specific Junk Files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Environment Variables / Secrets / Local Paths
+.env
